@@ -2194,7 +2194,7 @@ hash = "da22339ee701f874f8276aebe22075a309ac3a19de33ed811e143878d16e56a4"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_rescue.js"
-hash = "f3281c9ee45cdb1aa53fe9e906ee09ffe30a19518cef61fd4f37b8a0c2b4798b"
+hash = "db5b3925dbc99006623462a91ab9890901b0343a6cddd987c8e4688bcf444441"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_starter_kit.js"
