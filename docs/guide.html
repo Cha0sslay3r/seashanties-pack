@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sea Shanties Guide</title>
+<meta name="description" content="How everything works on Freedom V4: Sea Shanties: first steps, controls, travel, food, bosses, the Nether and the End, shaders and fixes.">
+<style>
+  :root { --bg:#0d1b26; --card:#132838; --ink:#eaf2f6; --mute:#9db3c2; --gold:#e8b44c; --sea:#3fa7c9; --red:#e2725b; --code:#0a1520; --line:#23445a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(1200px 600px at 50% -10%, #1d4660 0%, var(--bg) 60%); background-color:var(--bg); color:var(--ink);
+         font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 16px 72px; }
+  h1 { font-size:clamp(28px,6vw,42px); margin:0 0 6px; letter-spacing:-.5px; }
+  h1 span { color:var(--gold); }
+  .tag { color:var(--mute); margin:0 0 20px; }
+  nav { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 22px; }
+  nav a { font-size:14px; padding:6px 11px; border-radius:999px; background:var(--code); border:1px solid var(--line); color:var(--ink); text-decoration:none; }
+  nav a:hover { border-color:var(--gold); }
+  section { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 22px; margin-bottom:14px; scroll-margin-top:12px; }
+  h2 { font-size:20px; margin:0 0 10px; }
+  h2 .n { display:inline-grid; place-items:center; width:28px; height:28px; border-radius:50%; background:var(--sea); color:#06202d; font-size:15px; font-weight:800; margin-right:8px; vertical-align:2px; }
+  h3 { font-size:16px; margin:14px 0 4px; color:var(--gold); }
+  p { margin:0 0 8px; }
+  ul, ol { margin:4px 0 8px; padding-left:20px; }
+  li { margin:3px 0; }
+  .mute { color:var(--mute); }
+  kbd { display:inline-block; min-width:22px; text-align:center; padding:1px 6px; border-radius:6px; background:var(--code); border:1px solid #2f5570; font:600 13px/1.5 ui-monospace, Menlo, Consolas, monospace; }
+  table { width:100%; border-collapse:collapse; margin:6px 0 4px; font-size:15px; }
+  td { padding:6px 8px; border-top:1px solid var(--line); vertical-align:top; }
+  td:first-child { white-space:nowrap; width:1%; }
+  .warn { border-left:3px solid var(--red); padding:4px 0 4px 12px; margin:8px 0; }
+  .tip { border-left:3px solid var(--gold); padding:4px 0 4px 12px; margin:8px 0; }
+  a { color:var(--sea); }
+  footer { margin-top:24px; font-size:13px; color:var(--mute); }
+</style>
+</head>
+<body>
+<main>
+  <h1>How <span>Sea Shanties</span> works</h1>
+  <p class="tag">Everything you need, in the order you'll need it. Not installed yet? <a href="./">Start with the join page</a>.</p>
+  <nav>
+    <a href="#start">First steps</a><a href="#keys">Controls</a><a href="#harbour">The harbour</a><a href="#travel">Getting around</a>
+    <a href="#death">Dying</a><a href="#food">Food</a><a href="#bosses">Bosses</a><a href="#nether">The Nether</a><a href="#end">The End</a>
+    <a href="#danger">Sea dangers</a><a href="#looks">Shaders &amp; extras</a><a href="#help">If something breaks</a>
+  </nav>
+
+  <section id="start"><h2><span class="n">1</span>First steps</h2>
+    <ul>
+      <li>On your first join you get a <b>backpack</b> (press <kbd>B</kbd>) with a waystone, a raft, a compass, tools, food, torches and a bed. Then the <b>quest book</b> opens on its own.</li>
+      <li>The quest book is your guide. Every quest teaches one thing and pays coins. You can always open it from the book in your hotbar.</li>
+      <li><b>Quests with a check mark only finish when you click the check mark.</b> Try it on the very first one.</li>
+      <li>Hover any item and press <kbd>R</kbd> for its recipe or <kbd>U</kbd> for its uses (EMI). Clicking an item inside a quest does the same.</li>
+      <li>Put your bed in your first base, not in the harbour. Sleeping sets where you respawn.</li>
+    </ul>
+  </section>
+
+  <section id="keys"><h2><span class="n">2</span>Controls</h2>
+    <table>
+      <tr><td><kbd>B</kbd></td><td>Backpack</td></tr>
+      <tr><td><kbd>J</kbd> / <kbd>,</kbd></td><td>Map / new waypoint</td></tr>
+      <tr><td><kbd>`</kbd> (left of 1)</td><td>Hold while mining: Ultimine a whole ore vein or tree (costs hunger)</td></tr>
+      <tr><td><kbd>C</kbd></td><td>Zoom</td></tr>
+      <tr><td><kbd>Z</kbd></td><td>Dodge roll</td></tr>
+      <tr><td><kbd>R</kbd> <kbd>Y</kbd> <kbd>I</kbd> <kbd>X</kbd></td><td>Cataclysm armour abilities</td></tr>
+      <tr><td><kbd>V</kbd></td><td>Voice chat (talk to people near you)</td></tr>
+      <tr><td><kbd>U</kbd></td><td>Corpse menu (in the world)</td></tr>
+      <tr><td><kbd>K</kbd></td><td>Shaders on/off</td></tr>
+      <tr><td><kbd>W</kbd> while hovering a block</td><td>Ponder: Create shows how the block works</td></tr>
+      <tr><td><kbd>'</kbd></td><td>Claims map</td></tr>
+      <tr><td>Middle-click</td><td>Sort a chest or your inventory</td></tr>
+      <tr><td>Sneak + right-click, empty hand</td><td>Carry On: pick up a chest with its contents, or a small animal</td></tr>
+    </table>
+    <p class="mute">Mac: F-keys need <kbd>fn</kbd> (fn+F3 coordinates, fn+F5 third person). Sprint is a toggle so you don't hold Control.</p>
+  </section>
+
+  <section id="harbour"><h2><span class="n">3</span>Brass Harbour (spawn)</h2>
+    <ul>
+      <li>The harbour is a <b>safe zone</b>: no monsters spawn or live there, including sharks in the water.</li>
+      <li>It's protected: you can't break or build, but doors, gates, trapdoors, beds, anvils, workstations and villagers all work. Player shops and the bank work too.</li>
+      <li>You can put boats, rafts and ships in any water, and get on them anywhere. The open water <b>east of the quay</b> is the <b>Boat Harbour</b>, the best place to launch.</li>
+      <li><kbd>/spawn</kbd> takes you back here.</li>
+    </ul>
+  </section>
+
+  <section id="travel"><h2><span class="n">4</span>Getting around</h2>
+    <ul>
+      <li>There's no <kbd>/home</kbd>, <kbd>/tpa</kbd> or <kbd>/back</kbd> on purpose. The world is islands: you travel by sea.</li>
+      <li><b>Waystones</b>: place the one from your kit at your first base. Warping costs a little XP for the distance (at most 10 levels).</li>
+      <li><b>Boats</b>: raft first, then Small Ships (cog, brig, galleon...), then build your own physics ships with Create Aeronautics. The quest chapters <i>Ships</i> and <i>Shipwright's Manual</i> walk you through it.</li>
+      <li><b>Claims</b>: press <kbd>'</kbd> and claim the chunks of your base so nobody else can break it. Team up with friends to share a base.</li>
+      <li>Seasons change every few real days. Crops only grow fast <b>in their season</b>; hover a seed to see when.</li>
+    </ul>
+  </section>
+
+  <section id="death"><h2><span class="n">5</span>Dying</h2>
+    <ul>
+      <li>When you die, a <b>corpse</b> keeps all your items where you fell. Go back and open it to get everything back.</li>
+      <li><b>Last stand</b>: a hit that would kill you while you're above half health leaves you on 1 heart instead. It recharges after 30 seconds, so don't count on it twice.</li>
+      <li>If you're ever stuck (spawn-camped, trapped, charmed), ask Anant. He can send you home safely with your stuff.</li>
+    </ul>
+  </section>
+
+  <section id="food"><h2><span class="n">6</span>Food and cooking</h2>
+    <ul>
+      <li>Cooking is <b>hands-on</b> (Farmer's Delight + Hands-On Delight). Nothing opens a menu:
+        <ul>
+          <li><b>Cutting board</b>: put food on it, hold a knife and cut along the marks. One cut does up to 16.</li>
+          <li><b>Cooking pot</b>: over a fire or stove. Put ingredients in by hand and stir it yourself, then serve into bowls.</li>
+          <li><b>Skillet</b>: food fries on the side in the pan. Toss the pan to flip it.</li>
+          <li><b>Sandwiches and burgers</b> are built on the cutting board, not the crafting table: bread first, fillings, top slice last.</li>
+        </ul></li>
+      <li><b>Well Fed</b>: every proper meal (bowls, plates, feasts) gives extra hearts, speed and damage. A dish you haven't eaten in your last 4 meals gives <b>Well Fed II</b> for 8 minutes; repeats only give level I. Eat a variety.</li>
+    </ul>
+  </section>
+
+  <section id="bosses"><h2><span class="n">7</span>Bosses</h2>
+    <ul>
+      <li>The <i>Boss Flow</i> quest chapter lists every boss roughly in the order to fight them, as sailors' rumours. Finding them is up to you (Explorer's Compass helps).</li>
+      <li>Bosses are tougher than normal and get <b>+40% health for each extra player nearby</b> (up to +80%). One hit can never deal more than a small part of a boss's health, so bring steady damage, not one big swing.</li>
+      <li class="warn">Endgame bosses (Ignis, the Harbinger, the Leviathan and others) can one-shot you if you have less than <b>full diamond (20 armour)</b>.</li>
+      <li>Every big boss gives everyone fighting within 48 blocks a <b>Conqueror's Shard</b> and its own <b>Boss Eye</b>. Keep both. Fight as a crew and everyone gets one.</li>
+    </ul>
+  </section>
+
+  <section id="nether"><h2><span class="n">8</span>The Nether</h2>
+    <ul>
+      <li>You can go in any time, but without protection <b>Nether monsters hit 2.5× harder and take half damage from you</b>. Fine for a quick look, deadly for anything more.</li>
+      <li>Beat <b>2 big overworld bosses</b> to get 2 Conqueror's Shards. Craft a <b>Nether Ward Amulet</b>: gold on the corners, shards top and bottom, crying obsidian on the sides, a diamond in the middle.</li>
+      <li>Wear it in the <b>Nether Ward</b> slot of your accessories (curios) screen. Then the Nether is normal for you.</li>
+    </ul>
+  </section>
+
+  <section id="end"><h2><span class="n">9</span>The End</h2>
+    <ul>
+      <li>Eyes of Ender still lead you to a stronghold, but <b>the portal frames only take Boss Eyes</b>.</li>
+      <li>A portal needs <b>12 different Boss Eyes</b>, and the Eye of <b>Ignis</b>, of the <b>Netherite Monstrosity</b> and of the <b>Wither</b> must be among them. The whole server can pool eyes for one portal.</li>
+      <li>Even through a lit portal, the End only lets you in if <b>you helped kill Ignis and the Netherite Monstrosity yourself</b>. Otherwise you're sent back to spawn.</li>
+    </ul>
+  </section>
+
+  <section id="danger"><h2><span class="n">10</span>Sea dangers</h2>
+    <ul>
+      <li><b>Sirens</b> sing and pull you toward them (up to 30 seconds). Swim or sail away as soon as you hear one, or kill it.</li>
+      <li><b>Dragons</b> (Ice and Fire) attack from up to 48 blocks away. If a dragon is circling, hide under a roof.</li>
+      <li><b>Sea serpents, megalodons and deeplings</b> live in deep water. A boat is safer than swimming.</li>
+      <li><b>Legends of the Deep</b>: catch Tide's 7 legendary fish for two rewards you can't get any other way: the Angler's Crown (3 fish) and the Deepcaller sword (all 7).</li>
+    </ul>
+  </section>
+
+  <section id="looks"><h2><span class="n">11</span>Shaders and optional extras</h2>
+    <h3>Shaders (already installed)</h3>
+    <p><b>Options → Video Settings → Shader Packs</b>, pick one, click Done. <kbd>K</kbd> turns them on and off.</p>
+    <table>
+      <tr><td><b>Complementary Reimagined</b></td><td>Beautiful, keeps the Minecraft look. Good PC, or a Mac with 16 GB.</td></tr>
+      <tr><td><b>Complementary Unbound</b></td><td>Fancier light and clouds. Needs a good PC.</td></tr>
+      <tr><td><b>MakeUp Ultra Fast</b></td><td>Light and fast. <b>Best on a Mac or a laptop.</b></td></tr>
+    </table>
+    <p class="mute">Tested on a MacBook (M3 Pro): all three work, around 40–55 FPS.</p>
+    <h3>Optional extras (the checklist when the pack installs or updates)</h3>
+    <table>
+      <tr><td><b>Distance Horizons</b></td><td>See islands and mountains far beyond your render distance. Needs 16 GB of RAM. Off by default.</td></tr>
+      <tr><td><b>Spatial GUI</b></td><td>Chests and your inventory open as a 3D panel in the world. On by default; untick for normal flat menus.</td></tr>
+      <tr><td>Dynamic lights, sound physics, rain effects</td><td>Pretty but heavy. Off by default.</td></tr>
+    </table>
+    <p><b>Change your choices later:</b> in Prism, right-click the pack → <b>Folder</b>, open <b>.minecraft</b>, delete <b>packwiz.json</b>, then press Launch. The checklist shows again.</p>
+    <div class="tip"><b>8 GB computer?</b> Close Chrome and Discord before playing, keep render distance at 8, and skip Distance Horizons and the Complementary shaders.</div>
+  </section>
+
+  <section id="help"><h2><span class="n">12</span>If something breaks</h2>
+    <ul>
+      <li><b>"Unable to connect to server"</b>: in Multiplayer, add a server with the address <kbd>147.185.221.225:11539</kbd>. If that also fails, your Wi-Fi is blocking it; try a phone hotspot.</li>
+      <li><b>An error before the game even opens</b> (Prism can't update the pack): just press Launch again. If it keeps happening, check your internet.</li>
+      <li><b>The game stutters</b>: give it more memory (in Prism: right-click the pack → Edit → Settings → Java → 8192 MB on a 16 GB computer), and turn shaders off with <kbd>K</kbd>.</li>
+      <li><b>Lost, stuck or spawn-camped</b>: tell Anant. Nothing is lost while your corpse is out there.</li>
+    </ul>
+  </section>
+
+  <footer>Freedom V4: Sea Shanties · pack v0.3.0 · the pack updates itself every time you press Launch.</footer>
+</main>
+</body>
+</html>
