@@ -26,7 +26,6 @@ const BOSSES = {
   'block_factorys_bosses:sandworm': 200, 'block_factorys_bosses:yeti': 0, 'block_factorys_bosses:kraken': 0,
   'aquamirae:captain_cornelia': 0, 'aquamirae:maze_mother': 0,
   'mowziesmobs:frostmaw': 0, 'mowziesmobs:ferrous_wroughtnaut': 200, 'mowziesmobs:umvuthi': 200,
-  'randy:big_randy': 200, 'randy:enraged_randy': 0, 'randy:christmas_randy': 0, 'randy:james_harden': 0,
   'friendsandfoes:wildfire': 0, 'minecraft:wither': 0, 'minecraft:warden': 0, 'minecraft:elder_guardian': 0, 'minecraft:ender_dragon': 0
 }
 // Endgame bosses keep full one-shot power against players who rush them under-geared (armour below MIN_ARMOR).
@@ -34,7 +33,7 @@ const ENDGAME = {
   'cataclysm:ignis': 1, 'cataclysm:netherite_monstrosity': 1, 'cataclysm:the_harbinger': 1, 'cataclysm:maledictus': 1,
   'cataclysm:ancient_remnant': 1, 'cataclysm:scylla': 1, 'cataclysm:the_leviathan': 1, 'cataclysm:ender_guardian': 1,
   'iceandfire:fire_dragon': 1, 'iceandfire:ice_dragon': 1, 'iceandfire:lightning_dragon': 1,
-  'minecraft:wither': 1, 'minecraft:warden': 1, 'minecraft:ender_dragon': 1, 'randy:enraged_randy': 1, 'randy:james_harden': 1
+  'minecraft:wither': 1, 'minecraft:warden': 1, 'minecraft:ender_dragon': 1
 }
 const MIN_ARMOR = 20   // full diamond; below this, endgame bosses can one-shot
 // Boss tiers: health and damage multipliers. Endgame = ENDGAME list; mid = MID list; everything else in BOSSES = early.
@@ -42,7 +41,7 @@ const MID = {
   'block_factorys_bosses:kraken': 1, 'aquamirae:captain_cornelia': 1, 'aquamirae:maze_mother': 1, 'mowziesmobs:frostmaw': 1,
   'mowziesmobs:ferrous_wroughtnaut': 1, 'mowziesmobs:umvuthi': 1, 'iceandfire:hydra': 1, 'iceandfire:sea_serpent': 1,
   'block_factorys_bosses:infernal_dragon': 1, 'block_factorys_bosses:underworld_knight': 1, 'cataclysm:ender_golem': 1,
-  'cataclysm:the_prowler': 1, 'randy:christmas_randy': 1
+  'cataclysm:the_prowler': 1
 }
 const TIER = { early: { hp: 1.5, dmg: 1.25 }, mid: { hp: 2.0, dmg: 1.5 }, end: { hp: 3.0, dmg: 1.75 } }
 function tierOf(id) { return ENDGAME[id] ? TIER.end : MID[id] ? TIER.mid : TIER.early }

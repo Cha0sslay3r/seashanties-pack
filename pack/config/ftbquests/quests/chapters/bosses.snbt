@@ -33,7 +33,7 @@
 				{ entity: "block_factorys_bosses:pirate_captain", id: "7091C56AF850887B", type: "kill", value: 1L }
 			]
 			x: 2.00d
-			y: -5.25d
+			y: -4.38d
 		}
 		{
 			dependencies: ["40E022B75257DF43"]
@@ -46,7 +46,7 @@
 				{ entity: "block_factorys_bosses:yeti", id: "6D7DD8048B06821A", type: "kill", value: 1L }
 			]
 			x: 2.00d
-			y: -3.50d
+			y: -2.62d
 		}
 		{
 			dependencies: ["40E022B75257DF43"]
@@ -59,7 +59,7 @@
 				{ entity: "block_factorys_bosses:sandworm", id: "29DD21761B15FD50", type: "kill", value: 1L }
 			]
 			x: 2.00d
-			y: -1.75d
+			y: -0.88d
 		}
 		{
 			dependencies: ["40E022B75257DF43"]
@@ -72,7 +72,7 @@
 				{ entity: "mowziesmobs:ferrous_wroughtnaut", id: "3B95268819D58B73", type: "kill", value: 1L }
 			]
 			x: 2.00d
-			y: 0.00d
+			y: 0.88d
 		}
 		{
 			dependencies: ["40E022B75257DF43"]
@@ -85,7 +85,7 @@
 				{ entity: "mowziesmobs:umvuthi", id: "66E40FCD41EDC828", type: "kill", value: 1L }
 			]
 			x: 2.00d
-			y: 1.75d
+			y: 2.62d
 		}
 		{
 			dependencies: ["40E022B75257DF43"]
@@ -98,20 +98,7 @@
 				{ entity: "iceandfire:siren", id: "223736DEDF146E0C", type: "kill", value: 1L }
 			]
 			x: 2.00d
-			y: 3.50d
-		}
-		{
-			dependencies: ["40E022B75257DF43"]
-			icon: { count: 1, id: "minecraft:pumpkin_pie" }
-			id: "2BFBAAF88439B8A7"
-			rewards: [
-				{ id: "5CACEFFC7D4E7550", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }
-			]
-			tasks: [
-				{ entity: "randy:big_randy", id: "534388F12819F271", type: "kill", value: 1L }
-			]
-			x: 2.00d
-			y: 5.25d
+			y: 4.38d
 		}
 		{
 			dependencies: ["6ECDB11B24E81D1A" "29039B590902CE5A" "63121C01080C41E7"]

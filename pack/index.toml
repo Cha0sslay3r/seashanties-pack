@@ -1207,7 +1207,7 @@ hash = "18d2fe5c7aabf47537b1511adb68ef184eabd7b1fad4d49fb0db01482f95a1c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bosses.snbt"
-hash = "4d7ed247a959f50ec98d2b231537e3c3287e89d744dc3e1301b0ee2c97bf7e23"
+hash = "49ef0aafb6e42ed19a3fa4293416f5fb9e5c40968e731068a0be3cfea026f60a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/building.snbt"
@@ -1299,7 +1299,7 @@ hash = "9b4b0a5fbceda66537ad392c3d524d9e90af3f9f3c0550217c0fd5fd1eba1db2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "db063535bd74f435f3d8a843bc348db44eb74f9eb0a1deb1f63b2cd1653d4953"
+hash = "faca8e48949c2e1103d011a11c1173cd4ee2e759fba6c2d386aa11a88ea7aa8e"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -2167,7 +2167,7 @@ hash = "93ea477afaa06aa8b729ad93bfb2cc08a3c3053b522c1e767de0afdf87ba47b0"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_balance.js"
-hash = "5b64a612f45ff1d266c6e1d314e59b0a21774d217fba2f63075f82d5fe6f2327"
+hash = "b9d6abdcd50563b708185663664b1c3cfc7c7822d2ffa6ab0604ebf04f4c17db"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_claims.js"
@@ -2360,11 +2360,6 @@ metafile = true
 [[files]]
 file = "mods/better-tridents.pw.toml"
 hash = "d83ee1702019af573567e297666a14fa5681010e0f5203e88b72144138562189"
-metafile = true
-
-[[files]]
-file = "mods/big-randy.pw.toml"
-hash = "665807f0483a980da0a75f028a4bf6170c698e67dcd6df5c256cf0c2320c20c4"
 metafile = true
 
 [[files]]

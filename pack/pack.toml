@@ -1,12 +1,12 @@
 name = "Freedom V4: Sea Shanties"
 author = "Anant"
-version = "0.3.0"
+version = "0.3.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "8202e640469f6ab482112eebff2cfd44ae1d840402f05a31269fc408d2fe901d"
+hash = "0dd4e5be560e5c15c68126168ca7e1cdf6dc4ef7b9775793261b9c28e13a20a9"
 
 [versions]
 minecraft = "1.21.1"
