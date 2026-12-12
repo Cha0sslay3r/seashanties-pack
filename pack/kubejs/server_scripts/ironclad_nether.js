@@ -41,12 +41,12 @@ function nwIsWarded(p) {
 
 PlayerEvents.tick(event => {
   let p = event.player
-  if (p.age % 40 != 0) return
+  if (p.tickCount % 40 != 0) return
   let k = String(p.uuid)
   nwWarded[k] = nwHasAmulet(p)
   if (!nwInNether(p) || nwWarded[k] || p.isCreative() || p.isSpectator()) return
-  let now = p.level.getGameTime()
-  if (nwWarned[k] && now - nwWarned[k] < 12000) return   // every 10 min at most
+  let now = Date.now()
+  if (nwWarned[k] && now - nwWarned[k] < 600000) return   // every 10 min at most
   nwWarned[k] = now
   let n = p.username
   p.server.runCommandSilent('title ' + n + ' times 10 70 20')
@@ -74,7 +74,8 @@ EntityEvents.death(event => {
   if (!big || nwInNether(e)) return
   let name = e.displayName.getString()
   e.level.getPlayers().forEach(p => {
-    if (p.distanceToEntity(e) > 48) return
+    let dx = p.x - e.x, dy = p.y - e.y, dz = p.z - e.z
+    if (dx * dx + dy * dy + dz * dz > 48 * 48) return   // distanceTo() is ambiguous in Rhino
     p.give(Item.of(NW_SHARD))
     let got = p.persistentData.getInt('nw_bosses') + 1
     p.persistentData.putInt('nw_bosses', got)

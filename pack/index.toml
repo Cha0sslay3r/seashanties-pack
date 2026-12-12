@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/DistantHorizons.toml"
+hash = "95f71e88ecd200783e2eef76020db6696309448f529f89b1dc8e3c09c4e4492f"
+preserve = true
+
+[[files]]
 file = "config/adorablehamsterpets/items.toml"
 hash = "20ee9551425297eef90216dc95546b450685d32cfed4318474c3948130917fb4"
 
@@ -1286,7 +1291,7 @@ hash = "dc44456a86f1355428541744e98284830192a36c73850f0b96758af9e6078029"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
-hash = "4b7813bd2d28cebd74961f9263043cc0a556539035273b5614ed2d5741e13c9b"
+hash = "ace263cd7fba77a5e8d72963771498ef8e2ca6ce93a5f68f863cc686125b7ce8"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1294,7 +1299,7 @@ hash = "9b4b0a5fbceda66537ad392c3d524d9e90af3f9f3c0550217c0fd5fd1eba1db2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "41959d9a3594d87989368a1f18d8f312c6b963a79cb66d104cfd0d49fcd6da1d"
+hash = "db063535bd74f435f3d8a843bc348db44eb74f9eb0a1deb1f63b2cd1653d4953"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -2162,7 +2167,7 @@ hash = "93ea477afaa06aa8b729ad93bfb2cc08a3c3053b522c1e767de0afdf87ba47b0"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_balance.js"
-hash = "ed0b5737e285cd0df249f73465ad98d9ac71e6fb8dd8c1004776fa91a6b953d5"
+hash = "5b64a612f45ff1d266c6e1d314e59b0a21774d217fba2f63075f82d5fe6f2327"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_claims.js"
@@ -2170,11 +2175,11 @@ hash = "e175d5a97c44ed409e4cd983323468db4da5ee0409224f603517abd9d964cd55"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_collector.js"
-hash = "6c68da6af580255c26ff64718fc73fd91a5ce78a5df8b1a4b56bf46a878bff7b"
+hash = "5f89dbb649c05505486d28f68a7840c517863a47a01c802aec6ae4e26434a8a3"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_end.js"
-hash = "1a6918acd105c8d63ea714903d97f5ee6d387c02947e450e28ba1a06406fd168"
+hash = "60f9c9ae88a2d91e119311d0b3bc521ee1b37f2377918c1b8af252ef8f91871f"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_loot.js"
@@ -2186,7 +2191,7 @@ hash = "4dab34217a05000998f3e2deb45c0b6f6222af04723344417338c6d8640e31b1"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_nether.js"
-hash = "e576467568a9daad45dc0253091098b3aa9b0cb77384efbbb0c626b2601c7e2a"
+hash = "cba56512426027f1fe1d60cccb8aef01352c9a8572cd9b553756026092d97ede"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_recipes.js"
@@ -2708,6 +2713,16 @@ hash = "5bb23aa78e40f6d4a91ef4db15cf9192e308970bd0213ed92db1a009cb02963a"
 metafile = true
 
 [[files]]
+file = "mods/diegesis-api.pw.toml"
+hash = "31393a2e6050d90101da2389eb78f5d7b705d6e7481535859bf0b7fa80647e5c"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "9449bb1dae00bd64b95ced43aaf0fa5b0d0edcbf420af00934ab227e57f622db"
+metafile = true
+
+[[files]]
 file = "mods/double-doors.pw.toml"
 hash = "85f7e81e50c9a4fa7a250a798952c9cd51749f62311613439359bd793f20bbb1"
 metafile = true
@@ -2925,6 +2940,11 @@ metafile = true
 [[files]]
 file = "mods/handcrafted.pw.toml"
 hash = "5f4efb959baf7323513f0f33e8ad303b5fd7dd9213de3e1b9b8e71eda0f2fe07"
+metafile = true
+
+[[files]]
+file = "mods/handson-delight.pw.toml"
+hash = "5b867029f0d92125062087b16117763550e18ee865f548fb11420cf4d5a7d2c5"
 metafile = true
 
 [[files]]
@@ -3618,6 +3638,11 @@ hash = "aee86e6e6371b5bac7445ec7b5f13734f4f6f5a5672b6aaf213f5db8c8f231c7"
 metafile = true
 
 [[files]]
+file = "mods/spatial-gui.pw.toml"
+hash = "297d571a44ac9df4a0b265d86e41988e5f010cbd5e00c5a79f48f09d67a7e63e"
+metafile = true
+
+[[files]]
 file = "mods/spelunkery.pw.toml"
 hash = "f4f8c44a1fc3c2e769b9a6a03dd8c525c38b396f7043608f04282c2aa6ec972e"
 metafile = true
@@ -3891,3 +3916,18 @@ preserve = true
 file = "servers.dat"
 hash = "ffdf6f4000083ba9b046e2887faae176d2ba1f56798956afd77816abc7dd9705"
 preserve = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "238e0d2320bd1946831d47293b7d97e8dbbc9e14f15ea48daaea01a74cdd3672"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "d388e87cc4a8e710f9919f1ff9d29b67a3e936f851824085b5acc541993f2200"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "f580d560d1a23e5ff445d533b0dbb422d91ab883827ff2038e7ada1a3615061e"
+metafile = true

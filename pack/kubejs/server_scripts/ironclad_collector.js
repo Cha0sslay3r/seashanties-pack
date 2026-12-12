@@ -18,7 +18,7 @@ function fx(p, effect, ticks, amp) {
 
 PlayerEvents.tick(event => {
   let p = event.player
-  if (p.age % 40 != 0) return
+  if (p.tickCount % 40 != 0) return
   if (p.mainHandItem.id == TIDECALLER) {
     fx(p, $MobEffects2.DOLPHINS_GRACE, 60, 0)
     if (p.isInWaterOrRain()) fx(p, $MobEffects2.CONDUIT_POWER, 60, 0)
@@ -43,8 +43,8 @@ EntityEvents.beforeHurt(event => {
 ItemEvents.rightClicked(TIDECALLER, event => {
   let p = event.player
   let item = event.item
-  let now = p.level.getGameTime()
-  if (now - p.persistentData.getLong('deepcaller_wave') < WAVE_COOLDOWN) return
+  let now = Date.now()
+  if (now - p.persistentData.getLong('deepcaller_wave') < WAVE_COOLDOWN * 50) return
   p.persistentData.putLong('deepcaller_wave', now)
   try { p.cooldowns.addCooldown(item.item, WAVE_COOLDOWN) } catch (err) { }   // just the white cooldown bar on the item
   let hit = 0

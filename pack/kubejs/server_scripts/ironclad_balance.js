@@ -89,9 +89,9 @@ EntityEvents.beforeHurt(event => {
   }
   let hp = e.getHealth()
   if (dmg >= hp && hp >= e.getMaxHealth() * 0.5) {
-    let now = e.level.getGameTime()
+    let now = Date.now()  // getGameTime isn't callable from KubeJS here
     let last = e.persistentData.getLong('ironclad_last_stand')
-    if (now - last >= LAST_STAND_COOLDOWN) {
+    if (now - last >= LAST_STAND_COOLDOWN * 50) {
       event.setDamage(Math.max(0, hp - 2))
       e.persistentData.putLong('ironclad_last_stand', now)
       e.addEffect(new $MobEffectInstance($MobEffects.DAMAGE_RESISTANCE, 60, 2))

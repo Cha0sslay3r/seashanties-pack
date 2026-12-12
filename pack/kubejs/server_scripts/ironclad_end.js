@@ -108,7 +108,8 @@ EntityEvents.death(event => {
   if (!eye) return
   if (eye == 'dragon' && e.getMaxHealth() < 150) return   // only grown dragons
   e.level.getPlayers().forEach(p => {
-    if (p.distanceToEntity(e) > 48) return
+    let dx = p.x - e.x, dy = p.y - e.y, dz = p.z - e.z
+    if (dx * dx + dy * dy + dz * dz > 48 * 48) return   // distanceTo() is ambiguous in Rhino
     p.give(Item.of('ironclad:eye_' + eye))
     if (EE_PERSONAL[id]) p.persistentData.putBoolean(EE_PERSONAL[id], true)
     p.tell(Text.darkPurple('Boss Eye! ').append(Text.gray('You got the ')).append(Text.gold(Item.of('ironclad:eye_' + eye).hoverName.getString())).append(Text.gray('. 12 different eyes open an End portal.')))
@@ -122,7 +123,7 @@ function eeMayEnter(p) {
 // unqualified players who reach the End are sent home
 PlayerEvents.tick(event => {
   let p = event.player
-  if (p.age % 10 != 0) return
+  if (p.tickCount % 10 != 0) return
   if (String(p.level.dimension) != 'minecraft:the_end' || eeMayEnter(p)) return
   let need = []
   if (!p.persistentData.getBoolean('ee_killed_ignis')) need.push('Ignis')

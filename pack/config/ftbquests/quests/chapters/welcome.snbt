@@ -98,7 +98,7 @@
 				{ id: "31568C632197901E", type: "checkmark" }
 			]
 			x: 6.00d
-			y: 0.88d
+			y: 1.75d
 		}
 		{
 			dependencies: ["29733E9760C412C9"]
@@ -128,6 +128,19 @@
 		}
 		{
 			dependencies: ["410B98B452B3CC66"]
+			icon: { count: 1, id: "minecraft:spyglass" }
+			id: "3D118B72DDE1AF1D"
+			rewards: [
+				{ id: "10234C800CDF2E87", type: "xp_levels", xp_levels: 5 }
+			]
+			tasks: [
+				{ id: "2209921390AAB6D3", type: "checkmark" }
+			]
+			x: 6.00d
+			y: -1.75d
+		}
+		{
+			dependencies: ["410B98B452B3CC66"]
 			icon: { count: 1, id: "minecraft:iron_pickaxe" }
 			id: "2A9552CC028C7F4B"
 			rewards: [
@@ -137,7 +150,7 @@
 				{ id: "1EEABDC64909E89C", type: "checkmark" }
 			]
 			x: 6.00d
-			y: -0.88d
+			y: 0.00d
 		}
 		{
 			dependencies: ["33041CC80850B788"]

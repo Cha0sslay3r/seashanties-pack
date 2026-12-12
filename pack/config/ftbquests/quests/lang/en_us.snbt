@@ -196,7 +196,9 @@
 	quest.142644C28A842373.quest_desc: [
 		"The more different foods you eat, the better. Proper meals from &6Farmer's Delight&r give long buffs like &eNourishment&r (no hunger loss) and &eComfort&r (faster healing)."
 		""
-		"Start simple: a &6Cutting Board&r and a &6Flint Knife&r. Put food on the board and right-click with the knife."
+		"Start simple: a &6Cutting Board&r and a &6Flint Knife&r. Put food on the board, then hold the knife and &ecut along the marks&r yourself. One cut does up to 16 at once."
+		""
+		"Sandwiches and burgers are built &eon the board&r, not in the crafting table: bread first, then the fillings, top slice last."
 	]
 	quest.142644C28A842373.quest_subtitle: "Eat well, live long"
 	quest.142644C28A842373.title: "Ship's Galley"
@@ -1118,6 +1120,22 @@
 	]
 	quest.3D0EB020F793053C.quest_subtitle: "Getting items in and out"
 	quest.3D0EB020F793053C.title: "Funnels and Chutes"
+	quest.3D118B72DDE1AF1D.quest_desc: [
+		"&6Shaders&r are already installed. &eOptions > Video Settings > Shader Packs&r, pick one, click &eDone&r. &eK&r turns them on and off."
+		""
+		"&6Complementary Reimagined&r - beautiful, keeps the Minecraft look. Good PC or a Mac with 16 GB."
+		"&6Complementary Unbound&r - fancier light and clouds. Needs a good PC."
+		"&6MakeUp Ultra Fast&r - light and fast. &eBest choice on a Mac or a laptop.&r"
+		"{@pagebreak}"
+		"&6Optional extras&r (the list you ticked when the pack installed)"
+		""
+		"&6Distance Horizons&r - see islands and mountains far past your render distance. Needs 16 GB of RAM. Off by default."
+		"&6Spatial GUI&r - chests and your inventory open as a 3D panel in the world. On by default; untick it for normal flat menus."
+		""
+		"Change your mind later: in Prism, right-click the pack > &eFolder&r, open &e.minecraft&r, delete &epackwiz.json&r and press Launch. The list shows again."
+	]
+	quest.3D118B72DDE1AF1D.quest_subtitle: "Shaders and optional extras"
+	quest.3D118B72DDE1AF1D.title: "Make It Pretty"
 	quest.3D13A2DD4E0DAA97.quest_desc: [
 		"Big dishes are placed on a table and served in slices or bowls. Cook one for your crew before a raid."
 	]
@@ -1224,7 +1242,7 @@
 		""
 		"&e1.&r Quit Chrome, Discord and other apps before playing. They share the same 8 GB."
 		"&e2.&r Render distance &e8&r, simulation distance &e6&r."
-		"&e3.&r Leave shaders &coff&r (&eK&r toggles them). They're too heavy for 8 GB."
+		"&e3.&r Skip the Complementary shaders. If you want shaders, try &6MakeUp Ultra Fast&r (&eK&r toggles them)."
 		"&e4.&r The first load takes a few minutes and the first minute in the world can stutter. That's normal; it settles."
 	]
 	quest.410B98B452B3CC66.quest_subtitle: "No remapping needed"
@@ -1287,6 +1305,10 @@
 	quest.458048B9EC9DB69C.title: "Reforging"
 	quest.463D446859F0F953.quest_desc: [
 		"The &6Cooking Pot&r makes stews, soups and meals that give long buffs. Place it over a fire, a stove or a heated blaze burner."
+		""
+		"&6Hands-on cooking:&r the pot has &eno menu&r. It opens right where it stands: put the ingredients in by hand and &estir&r it yourself until the dish is done, then serve it into bowls. The skillet works the same way: toss it to flip the food. Friends nearby can watch you cook."
+		""
+		"Look up any dish in &eEMI&r as usual to see what goes in."
 		""
 		"&eNourishment&r stops hunger draining. &eComfort&r helps you heal. Big meals are worth it before a boss fight."
 		"{@pagebreak}"

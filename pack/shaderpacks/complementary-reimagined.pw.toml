@@ -1,0 +1,8 @@
+name = "complementary-reimagined"
+filename = "ComplementaryReimagined_r5.10.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip"
+hash-format = "sha1"
+hash = "7fc947d1e7032616e39d6adf8a7c5e6fc171b807"

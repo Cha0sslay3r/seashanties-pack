@@ -1,0 +1,8 @@
+name = "complementary-unbound"
+filename = "ComplementaryUnbound_r5.10.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip"
+hash-format = "sha1"
+hash = "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5"

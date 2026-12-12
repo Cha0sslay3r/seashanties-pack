@@ -1,0 +1,8 @@
+name = "diegesis-api"
+filename = "diegesis-neoforge-1.21.1-1.0.0-beta.24.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pyljrXOa/versions/5jH0ErP4/diegesis-neoforge-1.21.1-1.0.0-beta.24.jar"
+hash-format = "sha1"
+hash = "80caec5009329b42cb938e66efe20660e872ed02"

@@ -1,0 +1,8 @@
+name = "makeup-ultra-fast-shaders"
+filename = "MakeUp-UltraFast-9.6b.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip"
+hash-format = "sha1"
+hash = "a9c8a6e6282baa102002a59a848430346ea81996"
