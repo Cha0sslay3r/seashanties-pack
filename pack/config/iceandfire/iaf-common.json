@@ -24,7 +24,7 @@
     "canDespawn": true,
     "sleep": true,
     "digWhenStuck": true,
-    "destroyBoats": true,
+    "destroyBoats": false,
     "breakBlockCooldown": 5,
     "targetSearchLength": 48,
     "wanderFromHomeDistance": 40,
@@ -144,7 +144,7 @@
     "wanderMaxAltitude": 20
   },
   "seaSerpent": {
-    "spawnChance": 0.004,
+    "spawnChance": 0.0015,
     "griefing": false,
     "baseHealth": 20.0,
     "attackDamage": 4.0,

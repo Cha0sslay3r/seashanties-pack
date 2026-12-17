@@ -114,7 +114,7 @@
 				{ count: 2, id: "6D4B5B0CEE0D9694", item: { count: 1, id: "numismatics:sprocket" }, type: "item" }
 			]
 			tasks: [
-				{ id: "72A787F0EB7311F7", structure: "dungeons_arise:lighthouse", type: "structure" }
+				{ id: "72A787F0EB7311F7", structure: "#seashanties:quest/lighthouse", type: "structure" }
 			]
 			x: 4.00d
 			y: -0.88d

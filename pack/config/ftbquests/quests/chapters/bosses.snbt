@@ -300,7 +300,7 @@
 				{ id: "5858488117BB27BD", item: { count: 1, id: "numismatics:crown" }, type: "item" }
 			]
 			tasks: [
-				{ id: "61E1BAB0D4EE49E7", structure: "cataclysm:cursed_pyramid", type: "structure" }
+				{ id: "61E1BAB0D4EE49E7", structure: "#seashanties:quest/cursed_pyramid", type: "structure" }
 				{ entity: "cataclysm:ancient_remnant", id: "4FB6906145FCD919", type: "kill", value: 1L }
 			]
 			x: 8.00d
@@ -314,7 +314,7 @@
 				{ id: "1043953B338B9C7C", item: { count: 1, id: "numismatics:crown" }, type: "item" }
 			]
 			tasks: [
-				{ id: "6339D4962597BF46", structure: "cataclysm:frosted_prison", type: "structure" }
+				{ id: "6339D4962597BF46", structure: "#seashanties:quest/frosted_prison", type: "structure" }
 				{ entity: "cataclysm:maledictus", id: "345C0430778F7CB2", type: "kill", value: 1L }
 			]
 			x: 8.00d

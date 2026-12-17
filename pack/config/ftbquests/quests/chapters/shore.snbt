@@ -138,7 +138,7 @@
 			shape: "hexagon"
 			size: 1.5d
 			tasks: [
-				{ id: "2A999FF4D54429E1", item: { count: 1, id: "smallships:oak_cog" }, type: "item" }
+				{ id: "2A999FF4D54429E1", item: { count: 1, id: "smallships:dockyard" }, type: "item" }
 			]
 			x: 2.00d
 			y: 2.62d

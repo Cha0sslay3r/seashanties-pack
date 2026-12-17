@@ -16,7 +16,7 @@ features:
   item-merge-radius: 0.5
   lobotomize-villagers:
     # Makes villagers tick less often if they are stuck in a 1x1 space.
-    enabled: false
+    enabled: true
     # Decides the interval in between villager ticks when lobotomized.
     tick-interval: 20
 
@@ -24,7 +24,7 @@ features:
 # Automatically modifies dynamic settings based on the server performance.
 dynamic:
   # Enables dynamic performance checks.
-  enabled: false
+  enabled: true
   # The average MSPT to target.
   target-mspt: 35
   # The default values for dynamic settings.
@@ -32,59 +32,44 @@ dynamic:
   # Note: adding view / simulation distance here will override their value in server.properties.
   default-values:
     MOBCAP_PERCENTAGE: 100
-    CHUNK_TICK_DISTANCE: 10
-
-  # The settings that will be decreased when the server is overloaded, in the specified order.
-  # You can remove settings from the list that you don't want to be dynamically adjusted.
-  # ► max = The maximum value the server will increase the setting to.
-  # ► min = The minimum value the server will decrease the setting to.
-  # ► increment = The amount the setting will be increased or decreased by.
-  # ► interval = The amount of seconds between each check to increase or decrease.
+    CHUNK_TICK_DISTANCE: 6
+  # Seashanties (Dec 16): only ever LOWERS settings under lag; maxes = server.properties (view 8, sim 6)
   dynamic-settings:
     - setting: 'CHUNK_TICK_DISTANCE'
-      max: 10
-      min: 6
+      max: 6
+      min: 4
       increment: 1
       interval: 15
-
     - setting: 'MOBCAP_PERCENTAGE'
       max: 100
       min: 50
       increment: 10
       interval: 15
-
     - setting: 'SIMULATION_DISTANCE'
-      max: 10
-      min: 6
+      max: 6
+      min: 4
       increment: 1
       interval: 15
-
     - setting: 'CHUNK_TICK_DISTANCE'
-      max: 6
+      max: 4
       min: 2
       increment: 1
       interval: 15
-
     - setting: 'MOBCAP_PERCENTAGE'
       max: 50
       min: 30
       increment: 10
       interval: 15
-
     - setting: 'SIMULATION_DISTANCE'
-      max: 6
-      min: 2
+      max: 4
+      min: 3
       increment: 1
       interval: 15
-
     - setting: 'VIEW_DISTANCE'
-      max: 10
+      max: 8
       min: 5
       increment: 1
       interval: 150
-
-
-# A special mobcap that only affects the breeding of animals and villagers.
 breeding-cap:
   # Enables breeding caps.
   enabled: false

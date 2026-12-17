@@ -15,6 +15,10 @@
 		"Press, crush, wash, mix and smelt"
 	]
 	chapter.16EC3A672D5D07AC.title: "Create II: Processing"
+	chapter.1CCC52C808FFF2C3.chapter_subtitle: [
+		"Set foot on every kind of island"
+	]
+	chapter.1CCC52C808FFF2C3.title: "Island Hopper"
 	chapter.1FB60F04EED51746.chapter_subtitle: [
 		"From raft to physics-driven warship"
 	]
@@ -527,7 +531,7 @@
 	quest.22531C15FC789A08.quest_subtitle: "Wireless grid"
 	quest.22531C15FC789A08.title: "Storage in Your Pocket"
 	quest.22B04D99B8A151BD.quest_desc: [
-		"Place a &6Cannon&r on a ship that has cannon slots (Brigg, Galleon...). Load &6Cannon Balls&r and &6gunpowder&r, then fire from the side with right-click."
+		"Cannons are mounted at a &6Dockyard&r: park a ship that has cannon slots (Brigg, Galleon...) within 16 blocks, open the dockyard and click a slot (costs 1 cannon). Load &6Cannon Balls&r and &6gunpowder&r, then fire from the side with right-click."
 		""
 		"Grape shot and chain shot are good against sails and crews."
 	]
@@ -545,6 +549,11 @@
 	]
 	quest.22D3A1FAA784EB39.quest_subtitle: "The heart of the network"
 	quest.22D3A1FAA784EB39.title: "Controller"
+	quest.23A83587FCB3211D.quest_desc: [
+		"Twenty-four empty islands are left free for building. Step onto any one to tick this off. Claim it with your crew and make it yours."
+	]
+	quest.23A83587FCB3211D.quest_subtitle: "Set foot on a free build plot"
+	quest.23A83587FCB3211D.title: "A Place to Build"
 	quest.23D263023C4AAB5B.quest_desc: [
 		"An &6Electron Tube&r is polished rose quartz on an iron sheet. Every smart Create block needs one, and so do &6waystones&r and &6jetpacks&r in this pack."
 	]
@@ -594,6 +603,13 @@
 	]
 	quest.25DDE575580BB924.quest_subtitle: "Redstone links"
 	quest.25DDE575580BB924.title: "Wireless Redstone"
+	quest.25FFFB737CC9034D.quest_desc: [
+		"Land on each of these islands. Each one ticks off the moment you step ashore, and pops up in your &6Islands&r advancement tab."
+		""
+		"&6Dragon's Roost, Cursed Dunes, Frostbound Prison, Hydra Fen, Gorgon's Rest&r"
+	]
+	quest.25FFFB737CC9034D.quest_subtitle: "Five islands, five lairs"
+	quest.25FFFB737CC9034D.title: "Monster Isles"
 	quest.2617C6C8BFEAA862.quest_desc: [
 		"&6Create: Factory Logistics&r adds fluid packages. A &6Jar Packager&r boxes fluid into jars, and the &6Factory Fluid Gauge&r requests fluids the same way the item gauge does."
 	]
@@ -671,6 +687,13 @@
 	]
 	quest.287EB12220F361A3.quest_subtitle: "Pirate Captain and pirate ships"
 	quest.287EB12220F361A3.title: "Pirate Medal"
+	quest.2895930FCE1DFEAE.quest_desc: [
+		"Land on each of these islands. Each one ticks off the moment you step ashore, and pops up in your &6Islands&r advancement tab."
+		""
+		"&6Brassmoor, Old Kingdom, Spice Coast&r"
+	]
+	quest.2895930FCE1DFEAE.quest_subtitle: "Brassmoor, the Old Kingdom and the Spice Coast"
+	quest.2895930FCE1DFEAE.title: "The Great Islands"
 	quest.28CAE2C10ED387ED.quest_desc: [
 		"On water, a contraption floats if the water it pushes aside weighs more than it does."
 		""
@@ -874,15 +897,16 @@
 	quest.2EFC96B08967BA65.quest_subtitle: "Ocean ruins and shipwrecks"
 	quest.2EFC96B08967BA65.title: "Navigator's Chart"
 	quest.2F36473DFA5DA582.quest_desc: [
-		"&6Small Ships&r are real sailing ships you craft like boats. No Create needed."
+		"&6Small Ships&r are real sailing ships, built at a &6Dockyard&r beside deep water. No Create needed."
 		""
-		"&6Cog&r - small, quick, a little cargo."
+		"&6Galley&r / &6Drakkar&r - cheapest (96 planks), quick, oars and sail."
+		"&6Dhow&r - no iron at all (96 planks, 48 wool, 48 string)."
+		"&6Caravel&r - light and fast. &6Cog&r - small, a little cargo."
 		"&6Brigg&r - bigger hold, room for crew and cannons."
-		"&6Galley&r - oars and sail, fast in any wind."
-		"&6Galleon&r - the big one: lots of cargo, lots of cannons."
-		"&6Drakkar&r - a longship with shields."
+		"&6Galleon&r - the big one (336 planks, 12 iron ingots): lots of cargo, lots of cannons."
 		""
 		"&eW/S&r raise and lower sail, &eA/D&r steer, sneak + right-click opens cargo."
+		"Tick this once you have sailed your first ship."
 	]
 	quest.2F36473DFA5DA582.quest_subtitle: "Sailing without machines"
 	quest.2F36473DFA5DA582.title: "Small Ships"
@@ -981,6 +1005,15 @@
 	]
 	quest.35FA7FE887FD6D97.quest_subtitle: "The north stalls"
 	quest.35FA7FE887FD6D97.title: "Buy Your Parts"
+	quest.35FCA45D818377B9.quest_desc: [
+		"Beyond Brass Harbour the sea is full of &6designed islands&r: villages, farms, castles, monster lairs and big regions with several towns, plus &6free plots&r to build on."
+		""
+		"Every island has a &6jetty&r with a name sign and a lantern buoy. Look for the light at night."
+		""
+		"Each kind of island below ticks off when you land on all of its islands. Find them with an &6Atlas&r and a good ship."
+	]
+	quest.35FCA45D818377B9.quest_subtitle: "Sixty islands to find"
+	quest.35FCA45D818377B9.title: "Island Hopper"
 	quest.36311DCA566F09D8.quest_desc: [
 		"&7(Hint: quests with a &acheck mark&7 task only complete when you click the check mark. Try it on this one!)&r"
 		""
@@ -1217,6 +1250,11 @@
 	]
 	quest.40E022B75257DF43.quest_subtitle: "Read before you fight"
 	quest.40E022B75257DF43.title: "The Boss Ladder"
+	quest.40F88586F1376539.quest_desc: [
+		"You have stood on every kind of island in these seas. The Harbourmaster salutes you, Captain."
+	]
+	quest.40F88586F1376539.quest_subtitle: "Harbour isles, themed isles, great islands, monster isles and a build plot"
+	quest.40F88586F1376539.title: "Every Kind of Island"
 	quest.410B98B452B3CC66.quest_desc: [
 		"The pack ships with sensible keys. The ones worth remembering:"
 		""
@@ -1514,9 +1552,11 @@
 	quest.510F776EBFEC310D.quest_subtitle: "Hot air and steam"
 	quest.510F776EBFEC310D.title: "Balloons"
 	quest.52302CD67AAE6CF0.quest_desc: [
-		"A &6Dockyard&r lets you park a ship, repair it and customise it (sail colours, banners, plating)."
+		"The &6Dockyard&r builds every ship. With a ship parked within 16 blocks it also installs upgrades: &6Iron Scantlings&r (+durability), &6Cotton Sails&r (+speed), &6Copper Plating&r (+turning), plus shields, cannons and sail dye."
+		""
+		"It needs a free patch of water that is deep enough for the ship you pick."
 	]
-	quest.52302CD67AAE6CF0.quest_subtitle: "Storing and fixing ships"
+	quest.52302CD67AAE6CF0.quest_subtitle: "Building and upgrading ships"
 	quest.52302CD67AAE6CF0.title: "Dockyard"
 	quest.527715E968D4389E.quest_desc: [
 		"A prison in the ice holds a cursed soul."
@@ -1711,9 +1751,10 @@
 	quest.5DD935709EB02382.quest_subtitle: "Full diamond is the minimum"
 	quest.5DD935709EB02382.title: "Endgame"
 	quest.5E3B3FE7852B7C73.quest_desc: [
-		"Bigger hulls carry more and survive more hits. A &6Galleon&r is a floating base: beds, chests, cannons."
+		"Bigger hulls carry more and survive more hits. A &6Brigg&r costs 240 planks, 48 wool, 24 string, 8 iron ingots; a &6Galleon&r 336 planks, 72 wool, 36 string, 12 iron ingots. A Galleon is a floating base: beds, chests, cannons."
 		""
-		"&aTip:&r ships can be repaired. Hover them with goggles or look at their health bar."
+		"&aTip:&r park a ship within 16 blocks of a Dockyard to repair and upgrade it."
+		"Tick this once you own a Brigg or a Galleon."
 	]
 	quest.5E3B3FE7852B7C73.quest_subtitle: "Brigg and Galleon"
 	quest.5E3B3FE7852B7C73.title: "Upgrade Your Fleet"
@@ -1748,22 +1789,30 @@
 	quest.5F3E53E27EEF4A8A.quest_subtitle: "The collector's hunt"
 	quest.5F3E53E27EEF4A8A.title: "The Seven Legends"
 	quest.5F84849C4D9D5F52.quest_desc: [
-		"A raft is fine for a bay. For open sea you want a &6Cog&r."
+		"A raft is fine for a bay. For open sea you want a real ship, and ships are &6built at a Dockyard&r, not crafted."
 		""
-		"&e1.&r Build it at a crafting table (click the Cog to see the recipe)."
-		"&e2.&r Place it in water. Right-click to board."
-		"&e3.&r &eW/S&r set the sails, &eA/D&r steer. More sail = more speed."
-		"&e4.&r Sneak + right-click opens its cargo hold."
+		"&e1.&r Craft a &6Dockyard&r (click it to see the recipe) and place it on the shore next to deep water."
+		"&e2.&r Right-click it, pick the ship and the wood, then &6Build ship&r. The materials come from your inventory."
+		"&e3.&r Wait while it works. The ship appears in the water next to the dockyard."
+		"&e4.&r Right-click the ship to board. &eW/S&r set the sails, &eA/D&r steer. Sneak + right-click opens its cargo hold."
 		""
-		"Bigger ships (Brigg, Galley, Galleon, Drakkar) carry more crew and cargo and can mount &6cannons&r."
+		"A &6Cog&r costs 192 planks, 24 white wool, 12 string and 48 iron nuggets (3 minutes)."
+		"Cheaper starters: &6Galley&r or &6Drakkar&r (96 planks, 24 wool, 12 string, some iron nuggets, 2 minutes)."
 	]
-	quest.5F84849C4D9D5F52.quest_subtitle: "Small Ships: the Cog"
+	quest.5F84849C4D9D5F52.quest_subtitle: "Small Ships: the Dockyard"
 	quest.5F84849C4D9D5F52.title: "A Proper Ship"
 	quest.5F9833A540B767DF.quest_desc: [
 		"The market buys crops. In the right season, a big field and a harvester piston (Create III) pays well."
 	]
 	quest.5F9833A540B767DF.quest_subtitle: "Feeding the market"
 	quest.5F9833A540B767DF.title: "Big Harvest"
+	quest.5FBFFCAC80C1E879.quest_desc: [
+		"Land on each of these islands. Each one ticks off the moment you step ashore, and pops up in your &6Islands&r advancement tab."
+		""
+		"&6Sakura Isle, Mooshroom Holm, Red Mesa, Temple Jungle, Mangrove Tangle, Gloomhollow, Arcane Spire, Raider's Rock, Cloud Monastery, Bandit Bluff, Anchor \\& Ale, Shipwright's Yard, Pumpkin Hollow, Curator's Isle, Corsair's Haven, Skyport, Marketstead, Windmill Downs, Vinewall Fortress&r"
+	]
+	quest.5FBFFCAC80C1E879.quest_subtitle: "Every themed island"
+	quest.5FBFFCAC80C1E879.title: "Island Hopper"
 	quest.5FFB415C95FF40C4.quest_desc: [
 		"The oldest boss there is. Find the portal and finish the job."
 	]
@@ -2060,7 +2109,7 @@
 		""
 		"Put your &6raft&r on the water, hop in and paddle to the next island on the horizon. Bring the bed."
 		""
-		"&aLost your raft?&r Any wood makes another (click the raft to see the recipe). When you want something that can cross open sea with storage, build a &6Cog&r (Island Life chapter)."
+		"&aLost your raft?&r Any wood makes another (click the raft to see the recipe). When you want something that can cross open sea with storage, build a ship at a &6Dockyard&r (Island Life chapter)."
 	]
 	quest.742C10193081CB13.quest_subtitle: "Your first voyage"
 	quest.742C10193081CB13.title: "Cast Off"
@@ -2187,6 +2236,13 @@
 	]
 	quest.7D7E61655C1FEA92.quest_subtitle: "Captain Cornelia"
 	quest.7D7E61655C1FEA92.title: "Frozen Anchor"
+	quest.7E39554A6F73A20A.quest_desc: [
+		"Land on each of these islands. Each one ticks off the moment you step ashore, and pops up in your &6Islands&r advancement tab."
+		""
+		"&6Tradewind Cay, Harvest Isle, Cogworks, Coral Atoll, Smuggler's Cove, Ember Peak, Frostwatch, North Light, West Light&r"
+	]
+	quest.7E39554A6F73A20A.quest_subtitle: "The first nine islands around Brass Harbour"
+	quest.7E39554A6F73A20A.title: "Harbour Isles"
 	quest.7EF06E6C3209BDCE.quest_desc: [
 		"&e1.&r &6Powder Charges&r give the push. More charges = longer range (too many and a weak barrel bursts!)."
 		"&e2.&r A &6projectile&r: &6Solid Shot&r for hulls, &6HE Shell&r explodes, &6Shrapnel&r for crews, &6Grapeshot&r at close range."

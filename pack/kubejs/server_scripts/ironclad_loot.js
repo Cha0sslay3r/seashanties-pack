@@ -10,6 +10,8 @@ LootJS.modifiers(event => {
   event.addTableModifier(/dungeons_arise_seven_seas:chests\/(victory_frigate|unicorn_galleon).*/).randomChance(0.25).addLoot('ironclad:pirate_medal')
   event.addTableModifier(/mss:.*/).randomChance(0.15).addLoot('ironclad:sky_compass_core')
   event.addTableModifier(/(dungeons_arise_seven_seas:chests\/.*|minecraft:chests\/(shipwreck_map|buried_treasure)|hopo:chests\/.*|underwater_village:.*)/).randomChance(0.08).addLoot('ironclad:navigators_chart')
+  // Create Structures Overhaul chests hand out precision mechanisms (the gate for waystones/compasses): brass sheets instead (Dec 13)
+  event.addTableModifier(/create_structures_overhaul:.*/).replaceLoot('create:precision_mechanism', 'create:brass_sheet')
   // Leviathan Ink also from rare night fishing in a thunderstorm
   event.addTableModifier('minecraft:gameplay/fishing').randomChance(0.004).addLoot('ironclad:leviathan_ink')
 })

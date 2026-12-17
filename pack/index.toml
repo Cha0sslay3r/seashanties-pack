@@ -1099,7 +1099,7 @@ hash = "81af6c3944505da95595095cbaaee82cd7683df13a42f46358a9d179ba961f26"
 
 [[files]]
 file = "config/dynamicview.json"
-hash = "52776f8aee58768abdb680702288c5af1e1b80bbe47e50422173fc12259fb7d9"
+hash = "f12eede509dde4487604f140124b49938f8543953df69ff7b490047e6c964384"
 
 [[files]]
 file = "config/easyanvils-common.toml"
@@ -1155,7 +1155,7 @@ hash = "0d13bd235355809ff47837bcc156665a3bfdcc88a2c67133f165943059360bc4"
 
 [[files]]
 file = "config/explorerscompass-common.toml"
-hash = "a0867628abd6f9e052a618e61cab635a2fc04f8b2cbf93419857ba8ecec21e25"
+hash = "f747b093d622e09cdda9edadd216c50ae7197419085dc51977f8483ae29e8fc5"
 
 [[files]]
 file = "config/exposure-common.toml"
@@ -1207,7 +1207,7 @@ hash = "18d2fe5c7aabf47537b1511adb68ef184eabd7b1fad4d49fb0db01482f95a1c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bosses.snbt"
-hash = "49ef0aafb6e42ed19a3fa4293416f5fb9e5c40968e731068a0be3cfea026f60a"
+hash = "5e863c4bc7b2e65194a86516bbd20d1a6eeef3ba0e0c0f98f0ea9c1ce7b69d27"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/building.snbt"
@@ -1243,7 +1243,7 @@ hash = "2cd4e555809323bbc15057a4875b135ade74adbfc3358cf8249c5206bff8ae1f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/explore.snbt"
-hash = "ff14c11acd372c4dc4333ffcc4e70f21e5b0673fb83d51004b594aff7d1eaefe"
+hash = "be3c96d1918c6eb64151c1ffc90b52df7aaa0b7cc2254258b678392471417052"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fishing.snbt"
@@ -1275,11 +1275,11 @@ hash = "6843f6f940fe428c39a158d295418ad28dabfa642b31e04f18380fb236b214b0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ships.snbt"
-hash = "4a97b31431ebbb1ffffe90bf95cc6cd6b4064332d419ea477645e1e434703423"
+hash = "c5df59fd4356f917c55623642cf5de2646e8866463ee0e18f5d78b6883bf88b0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/shore.snbt"
-hash = "fb9dccfe870c3019ce0c292a0b310e0eaf204af3a1effaf8a7f8347a1dfa2a13"
+hash = "b2f2215947e303256929c2274b56b2e8e4e36d767cd1a64eff42080390bc0262"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
@@ -1299,7 +1299,7 @@ hash = "9b4b0a5fbceda66537ad392c3d524d9e90af3f9f3c0550217c0fd5fd1eba1db2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "faca8e48949c2e1103d011a11c1173cd4ee2e759fba6c2d386aa11a88ea7aa8e"
+hash = "28a505a00b7dda55743f5b2f7bfe0f21b5092c17eb50356a1308fa7ddfa62107"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1311,7 +1311,7 @@ hash = "47c74e5b08ccacbd39330a1367813e9437660ed603af42923fec6182b2349bed"
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"
-hash = "08a0c443c11dc498c5fc17dcecd72bb47ba023a1f37b317dd06a57940835c3c1"
+hash = "0f6703493e6880dca36385d0daaa6d3b20fcb898ce309800cc4e1f16bbc10af5"
 
 [[files]]
 file = "config/idas-neoforge-1_21.toml"
@@ -1320,6 +1320,10 @@ hash = "7c81cad8f7fe70cb4538c76023f39bf17b8d3d65226ae71084e61844d7aa34d4"
 [[files]]
 file = "config/immersive_melodies.json"
 hash = "6c4b146eee304909bc56343e67add79a9f17107bf1a0db5798923932926fe793"
+
+[[files]]
+file = "config/immersive_optimization.json"
+hash = "85f646a10a41a2ea85237b3c4af2375823ca84ac5ab6eacef3981bdd94f3f7ac"
 
 [[files]]
 file = "config/immersive_paintings/client_config.toml"
@@ -1479,7 +1483,7 @@ hash = "7dda83d4436419564b495e65b4123ab8453eb926cdd8dabc526e41d3ace6bf40"
 
 [[files]]
 file = "config/openpartiesandclaims-server.toml"
-hash = "d45598958d7bc13d05885049d6b8fadcdf91788ad0a020f52e365e8f95d251ef"
+hash = "38e02152bb7f2cebda7ce72987a251b3a71b6ac4fb9350e1abf683f53bf59c57"
 
 [[files]]
 file = "config/packetfixer.properties"
@@ -1603,7 +1607,7 @@ hash = "4e2f107c82525ff20826afb1a835b1a88c8ed2fbeacaf5b6665cf03976cb9cc1"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "a48cbcce28ce21b45b0f336126cefe8cd30169426f3567d8865ddb1b579d0523"
+hash = "c7a36f6ddd4ad7327d3581fa4b72e9d1e4c5bec49f067c33a9050c463c02f795"
 
 [[files]]
 file = "config/servercore/optimizations.yml"
@@ -1704,10 +1708,6 @@ hash = "9573c64dd047712ef1c7ec7f8e2a2b442906f7272eb0c0c73986fc876a3e6235"
 [[files]]
 file = "config/spark/config.json"
 hash = "3cc236aa5b81417866544d571bf899c77610223c10f97d12d343ff93fb573bcf"
-
-[[files]]
-file = "config/spark/tmp-client/about.txt"
-hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
 
 [[files]]
 file = "config/spelunkery-common.toml"
@@ -1819,7 +1819,7 @@ hash = "8f198622fba0fb43ca16e5402bff53458e7af5482462f8821ef690140a251bef"
 
 [[files]]
 file = "config/waystones-common.toml"
-hash = "e9617c56486b8c3d691bd1cf5cfd10f8be278a2bc715585169007d82d4dbcb11"
+hash = "d9155dff46d5299c912f1ed84309f6b75f3f0d41328e76c5be96f8c5bbe9d043"
 
 [[files]]
 file = "config/weaponleveling.json"
@@ -2002,6 +2002,10 @@ file = "kubejs/assets/reforged/models/item/weaponsmiths_hammer.json"
 hash = "8e8e3c5487d0de0f4be4f3bfa090753f3a49644f6baa718ceb06835a0195aa93"
 
 [[files]]
+file = "kubejs/assets/seashanties/lang/en_us.json"
+hash = "c471e9cf24c798091450413eaf9fff8437d73f72732d9946a646457ee9fc15ac"
+
+[[files]]
 file = "kubejs/data/benssharks/neoforge/biome_modifier/axodile_biome_modifier.json"
 hash = "8d4facd8e384f2e72ebdf007473c067aff9c18c8770870eb3230ae245ed2bf9b"
 
@@ -2167,7 +2171,7 @@ hash = "93ea477afaa06aa8b729ad93bfb2cc08a3c3053b522c1e767de0afdf87ba47b0"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_balance.js"
-hash = "b9d6abdcd50563b708185663664b1c3cfc7c7822d2ffa6ab0604ebf04f4c17db"
+hash = "f5cf84d35d74b9d2b13566f48ecba53c19fd50c934b4fb6fde4be01b93fcc074"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_claims.js"
@@ -2183,7 +2187,7 @@ hash = "60f9c9ae88a2d91e119311d0b3bc521ee1b37f2377918c1b8af252ef8f91871f"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_loot.js"
-hash = "2086e4f3748d725de08945ce5748444a89952369d3a706f7f2e8da0111a7c335"
+hash = "99027d667ca0bc83625722a19db0d4716bf2c062e29a730a23328726acc8f87e"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_meals.js"
@@ -2194,8 +2198,12 @@ file = "kubejs/server_scripts/ironclad_nether.js"
 hash = "cba56512426027f1fe1d60cccb8aef01352c9a8572cd9b553756026092d97ede"
 
 [[files]]
+file = "kubejs/server_scripts/ironclad_phantoms.js"
+hash = "da582f4467e9d78243a2ec61db41f02e5e85d17fa93e57e76ff99c012d87d6b8"
+
+[[files]]
 file = "kubejs/server_scripts/ironclad_recipes.js"
-hash = "da22339ee701f874f8276aebe22075a309ac3a19de33ed811e143878d16e56a4"
+hash = "e9721760b220b4afd8590767eeaba19c6c6309706c8bc367f687586372262bec"
 
 [[files]]
 file = "kubejs/server_scripts/ironclad_rescue.js"
@@ -2980,6 +2988,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-melodies.pw.toml"
 hash = "cda0cefeafea780c09ba80f32c2981bbb7feaeb4805909d87e7c74bbf06f91fc"
+metafile = true
+
+[[files]]
+file = "mods/immersive-optimization.pw.toml"
+hash = "3ff8128fdf5864cfb30c2fe6049789643eda42ae12bf86de4c872695ece499aa"
 metafile = true
 
 [[files]]

@@ -10,9 +10,9 @@
 	#The maximum radius that will be searched for a structure. Raising this value will increase search accuracy but will potentially make the process more resource intensive.
 	# Default: 10000
 	# Range: 0 ~ 1000000
-	maxRadius = 10000
+	maxRadius = 30000
 	#A list of structures that the compass will not display in the GUI and will not be able to search for. Wildcard character * can be used to match any number of characters, and ? can be used to match one character. Ex: ["minecraft:buried_treasure", "minecraft:end*", "minecraft:*village*"]
-	structureBlacklist = []
+	structureBlacklist = ["seashanties:isles/*", "ctov:*/village_underground", "dungeons_arise:foundry", "dungeons_arise:giant_mushroom", "dungeons_arise:heavenly_*", "dungeons_arise:mining_system", "dungeons_arise:scorched_mines", "dungeons_arise_seven_seas:victory_frigate", "friendsandfoes:citadel"]
 	#The default number of XP levels consumed when searching for a structure. Individual structures can be configured via xpLevelOverrides.
 	# Default: 0
 	# Range: 0 ~ 3

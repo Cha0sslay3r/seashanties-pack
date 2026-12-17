@@ -69,4 +69,13 @@ ServerEvents.recipes(event => {
   hammer('reforged:weaponsmiths_hammer', 'create:iron_sheet', 'minecraft:iron_block')
   hammer('reforged:toolsmiths_hammer', 'create:copper_sheet', 'minecraft:copper_block')
   hammer('reforged:armorers_hammer', 'create:brass_sheet', 'create:brass_block')
+
+  // ---- Create Deco ships a broken 'placard' recipe (old JSON format): un-dye a coloured placard with white dye ----
+  event.shapeless('create:placard', ['#createdeco:placards', 'minecraft:white_dye']).id('ironclad:placard_from_dyed')
+  // ---- Other mod recipes that fail to load on 1.21.1 (old JSON formats / renamed items), re-added working ----
+  event.shaped('yuushya:gardener_gift_box', ['BBB', 'BXB', 'BBB'], { B: 'minecraft:short_grass', X: 'yuushya:plain_gift_box' }).id('ironclad:yuushya_gardener_gift_box')
+  event.shaped('yuushya:painter_gift_box', ['B#B', 'BXB', 'BBB'], { B: 'minecraft:yellow_wool', '#': 'yuushya:plain_gift_box', X: 'minecraft:book' }).id('ironclad:yuushya_painter_gift_box')   // the_encyclopedia isn't a registered item
+  event.blasting('yuushya:gray_wall', 'minecraft:light_gray_concrete_powder').xp(0.1).cookingTime(120).id('ironclad:yuushya_gray_wall_b1')
+  event.blasting('yuushya:gray_wall', 'minecraft:gray_concrete_powder').xp(0.1).cookingTime(120).id('ironclad:yuushya_gray_wall_b2')
+  event.custom({ type: 'create:compacting', ingredients: [{ item: 'adorablehamsterpets:sunflower_seeds' }], results: [{ id: 'createaddition:seed_oil', amount: 100 }] }).id('ironclad:hamster_seed_oil')
 })

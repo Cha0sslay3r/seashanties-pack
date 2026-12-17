@@ -2,7 +2,7 @@
   "minChunkViewDist": {
     // The minimum chunk view distance allowed to use. 
     // Default: 10, minimum 3, maximum 200
-    "minChunkViewDist": 10
+    "minChunkViewDist": 6
   },
 
   "maxChunkViewDist": {
