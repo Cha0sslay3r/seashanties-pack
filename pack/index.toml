@@ -1299,7 +1299,7 @@ hash = "9b4b0a5fbceda66537ad392c3d524d9e90af3f9f3c0550217c0fd5fd1eba1db2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "28a505a00b7dda55743f5b2f7bfe0f21b5092c17eb50356a1308fa7ddfa62107"
+hash = "39d24477cbdc8a2bb30433760a6df53cda3f17887cdadd9417e359be3e278e3a"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -3643,11 +3643,6 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "aee86e6e6371b5bac7445ec7b5f13734f4f6f5a5672b6aaf213f5db8c8f231c7"
-metafile = true
-
-[[files]]
-file = "mods/spatial-gui.pw.toml"
-hash = "297d571a44ac9df4a0b265d86e41988e5f010cbd5e00c5a79f48f09d67a7e63e"
 metafile = true
 
 [[files]]

@@ -1158,7 +1158,6 @@
 		"&6Optional extras&r (the list you ticked when the pack installed)"
 		""
 		"&6Distance Horizons&r - see islands and mountains far past your render distance. Needs 16 GB of RAM. Off by default."
-		"&6Spatial GUI&r - chests and your inventory open as a 3D panel in the world. On by default; untick it for normal flat menus."
 		""
 		"Change your mind later: in Prism, right-click the pack > &eFolder&r, open &e.minecraft&r, delete &epackwiz.json&r and press Launch. The list shows again."
 	]
